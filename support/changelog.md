@@ -2,7 +2,7 @@
 title: Changelog
 description: 
 published: true
-date: 2026-10-24T04:57:14.332Z
+date: 2026-11-19T01:32:04.159Z
 tags: 
 editor: markdown
 dateCreated: 2026-08-21T02:10:31.873Z
@@ -11,6 +11,36 @@ dateCreated: 2026-08-21T02:10:31.873Z
 # goHash Changelog
 
 Summary of changes and improvements in goHash
+
+## 2026-11-10 - v1.1.8
+
+Finance, Event Registration, and Portal Workflow Improvements
+
+> Manage financial records more completely, configure clearer event registration flows, and work more efficiently across attendance, statistics, and portal views.
+{.is-info}
+
+### Summary
+- This release expands Hash Cash payable workflows, improves public statistics and run attendance, and refines event registration and responsive portal experiences.
+
+### New Features
+- Portal: Manage vendors, payable records, custom payees, settlements, payment history, and finance attachments in Hash Cash.
+- Portal: New restricted Finance role for payable entry and review workflows.
+- Sites: Public statistics now include guest attendance and adapt charts to the data available for each kennel.
+- Portal: Run Master access supports scoped run and attendance management.
+- Events: Configure registration names as a single name or a name plus hash name.
+- Events: Optionally collect a registration country for solo registrations or the main contact on group registrations.
+
+### Updates
+- Portal: Finance reports, activity views, transaction details, payment allocations, and payable pricing are clearer and more consistent.
+- Portal: Run attendance now ranks members by recent participation and provides more focused responsive controls.
+- Portal: Event registration forms and group attendee details provide clearer pricing, add-ons, payment status, and editing workflows.
+- Portal: Event dashboards, quick actions, kennel switching, tables, and mobile cards work more consistently across screen sizes.
+- Sites: Run and event details now present attendance, locations, fees, directions, and registration information more clearly.
+
+### Fixes
+- Portal: Improved payment approval, payable settlement, transaction editing, and finance detail handling.
+- Sites: Public run details now prefer recorded attendance when it is available.
+- Sites: Corrected responsive layout, navigation, and event registration editing issues across public pages.
 
 ## 2026-10-24 - v1.1.7
 

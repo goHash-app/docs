@@ -2,7 +2,7 @@
 title: Pages
 description: Create pages for your kennel site.
 published: true
-date: 2026-05-31T03:22:03.048Z
+date: 2026-11-28T09:15:45.642Z
 tags: 
 editor: markdown
 dateCreated: 2026-02-10T02:22:21.238Z
@@ -35,6 +35,7 @@ Available block types:
 - **Table**: A structured table for lists such as office bearers, years, awards, or records.
 - **Gallery**: A photo gallery with clickable thumbnails and a lightbox viewer.
 - **Files**: A simple list of downloadable files.
+- **FAQ**: A structured list of questions and plain-text answers with a question overview and collapsible answers.
 
 You can add multiple blocks to one page and reorder them with the up/down actions.
 
@@ -84,6 +85,18 @@ File blocks are for standalone downloads such as PDFs, spreadsheets, documents, 
 - Change the label when you want the public display name to be friendlier than the original filename.
 - Visitors see a download list on the public page.
 - Empty file blocks are not shown.
+
+## FAQ blocks
+
+FAQ blocks are for questions and answers that should be easy for visitors to scan and open individually.
+
+- Add one or more question-and-answer items to the block.
+- Use the optional category field to group related questions in the overview and answer list.
+- Reorder, edit, or remove items from the page editor without changing the page's main content.
+- Visitors can select a question from the overview or open an answer directly in the accordion.
+- Multiple answers can remain open at the same time.
+- Answers are plain text, with line breaks preserved. Links, lists, and rich formatting are not supported in this block.
+- Empty or invalid items are not shown publicly; complete each question and answer before publishing.
 
 ## Uploading page assets
 

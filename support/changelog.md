@@ -2,7 +2,7 @@
 title: Changelog
 description: 
 published: true
-date: 2026-11-19T01:32:04.159Z
+date: 2026-12-05T09:36:03.401Z
 tags: 
 editor: markdown
 dateCreated: 2026-08-21T02:10:31.873Z
@@ -11,6 +11,97 @@ dateCreated: 2026-08-21T02:10:31.873Z
 # goHash Changelog
 
 Summary of changes and improvements in goHash
+
+## 2026-12-05 - v1.1.11
+
+Event Registration and Portal Workflow Improvements
+
+> Manage more flexible event registrations, review payments with greater clarity, and move through Event Dashboard workflows more quickly.
+{.is-info}
+
+### Summary
+- This release adds mixed-ticket group registrations, improves payment and receipt handling, and streamlines event registration and dashboard workflows across portal and public event pages.
+
+### New Features
+- Portal: Allow different ticket types for attendees within the same group registration.
+- Portal: Configure a reply address for event registration messages so responses reach the right event team.
+- Portal: Choose whether to not send an email notification when accepting or rejecting a payment receipt.
+- Sites: Confirm before starting a fresh registration or removing an attendee from an existing registration.
+
+### Updates
+- Portal: Carry selected add-ons through attendee ticket changes and show attendee-specific ticket, add-on, and payment details more clearly.
+- Portal: Payment and receipt history now presents approved receipts, amounts, outstanding balances, and rejected-payment guidance more clearly.
+- Portal: Event Dashboard actions open the relevant registration directly, show registration codes consistently, and list newest registrations first.
+- Portal: Open the public event page directly from the dashboard, with Event QR available from the adjacent menu item.
+- Sites: Registration navigation and resume behavior are clearer when moving between event pages or starting a new registration.
+- Sites: Registration confirmations and pass details show only the add-ons relevant to the attendee's ticket.
+- Sites: Who's Coming views show partial-payment states and attendee summaries more clearly across screen sizes.
+
+### Fixes
+- Events: Corrected free ticket changes, zero-value adjustments, and payment states when registrations contain a mix of paid and free attendees.
+- Events: Corrected group registration add-on loading and summary totals when attendees use different tickets.
+- Events: New group registrations now require at least two attendees, while existing legacy groups remain editable.
+- Events: Corrected payment approval and transfer eligibility when receipts or order states do not represent a settled payment.
+- Events: Improved registration summaries so "data" add-ons are not shown as items that need payment or collection.
+- Events: Hidden ticket options with no remaining capacity from secure registration areas.
+
+
+## 2026-11-29 - v1.1.10
+
+Event Registration, Ticket Capacity, and Site Content Improvements
+
+> Build more flexible event experiences, manage registrations with greater confidence, and publish richer event content.
+{.is-info}
+
+### Summary
+- This release adds staged registration transfers, flexible ticket capacity controls, configurable event navigation, custom waivers, and richer page editing while improving event check-in and registration clarity.
+
+### New Features
+- Events: Transfer a registration to another runner through a guided sender and recipient confirmation flow.
+- Events: Configure ticket capacity by phase, including unlimited, shared, and capacity-only registration periods.
+- Events: Add custom navigation links and published Pages to an event website.
+- Events: Add an optional custom waiver to registration flows.
+- Pages: Create structured FAQ sections with grouped questions and rich-text answers.
+- Pages: Choose and preserve Markdown editing mode for page content.
+
+### Updates
+- Events: Registration transfers now preserve kennel selections, show transfer history with country details, and provide clearer waiver and payment guidance.
+- Events: Check-in now focuses add-on collection on items that need to be collected, with clearer unpaid and mobile group workflows.
+- Events: Registration summaries and emails show collectable add-ons without clutter from registration-data questions and preferences.
+- Events: Public ticket availability and registration messaging now reflect phase capacity and closing conditions more clearly.
+- Portal: Event navigation, run locations, attendance controls, and page editing are more consistent on smaller screens.
+- Sites: Event pages can present linked content alongside built-in event destinations with clearer navigation.
+
+### Fixes
+- Events: Preserved selected add-ons when editing solo registrations.
+- Events: Corrected zero-priced registration-data selections and payment approval cases without a payment method.
+- Events: Revised add-on variants, registration balances, transfer links, and completion states now remain consistent across the workflow.
+- Sites: Corrected event navigation refreshes when internal page slugs change.
+
+## 2026-11-20 - v1.1.9
+
+Event Check-In and Registration Improvements
+
+> Run event check-in more smoothly and give registrants clearer, more flexible event journeys.
+{.is-info}
+
+### Summary
+- This release adds an additional dual-step event check-in workflow, improves registration navigation and visibility, and refines attendance and event layouts across screen sizes.
+
+### New Features
+- Events: Check in attendees using a dual-step registration flow.
+- Events: Record partial collection notes during check-in.
+- Events: Add registration country for individual registrations or the main contact in group registrations.
+- Events: Use responsive event navigation, registration steps, and Who's Coming controls.
+
+### Updates
+- Events: Capacity, registration closure, attendee summaries, and kennel details are clearer in Who's Coming.
+- Events: Registration pages and dashboards present names, tabs, controls, and tables more consistently on mobile.
+- Portal: Run attendance rows and filter controls are more compact and easier to use on smaller screens.
+
+### Fixes
+- Events: Corrected registration table spacing and mobile name display.
+- Sites: Improved responsive registration fields and homepage block ordering.
 
 ## 2026-11-10 - v1.1.8
 

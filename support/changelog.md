@@ -2,7 +2,7 @@
 title: Changelog
 description: 
 published: true
-date: 2026-12-05T09:36:03.401Z
+date: 2026-12-15T08:51:10.700Z
 tags: 
 editor: markdown
 dateCreated: 2026-08-21T02:10:31.873Z
@@ -11,6 +11,33 @@ dateCreated: 2026-08-21T02:10:31.873Z
 # goHash Changelog
 
 Summary of changes and improvements in goHash
+
+## 2026-12-15 - v1.1.12
+
+Event Registration Management and Payment Clarity
+
+> Manage registration changes and cancellations with more control, find records faster, and get clearer payment and receipt guidance.
+{.is-info}
+
+### Summary
+- This release improves event registration management across the portal and public event pages, with clearer payment details and more useful registration tools.
+
+### New Features
+- Portal: Filter event registrations by payment status and identify likely duplicate registrations by name or email.
+- Portal: Cancel registrations while retaining their history, then reactivate them when needed; optionally notify registrants by email.
+- Portal: Review a searchable event activity log when the event manager enables it.
+
+### Updates
+- Portal: Registration summaries show registration IDs and make overpayments easier to spot.
+- Portal: Registration lists and add-on totals better reflect attendee and registration status.
+- Portal: Review payment receipts with clearer guidance about amounts and the next steps for accepting or rejecting a payment.
+- Sites: Payment instructions and receipt status are clearer during registration follow-up, including when a receipt needs to be replaced.
+- Sites: Registration emails include clearer payment details and instructions for completing or following up on a payment.
+
+### Fixes
+- Portal: Keep attendee ticket and add-on selections, payment history, and registration details consistent when editing registrations.
+- Sites: Preserve registration details and pricing when changing attendee or group registration details.
+- Sites: Improve event navigation on mobile linked pages.
 
 ## 2026-12-05 - v1.1.11
 
